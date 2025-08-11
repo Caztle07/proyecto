@@ -1,0 +1,177 @@
+﻿<Window x:Class="Semaforo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Semáforos Vivos" Height="720" Width="1280" Background="#1E1E1E"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <Style x:Key="EstiloSemaforo" TargetType="Ellipse">
+            <Setter Property="Width" Value="15"/>
+            <Setter Property="Height" Value="15"/>
+            <Setter Property="Margin" Value="0,1"/>
+            <Setter Property="Stroke" Value="Black"/>
+            <Setter Property="StrokeThickness" Value="1"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Canvas Name="LienzoInterseccion" Background="#2A2A2A" Margin="10,10,290,50">
+            <Rectangle Canvas.Left="0" Canvas.Top="275" Width="1000" Height="70" Fill="#3C3C3C"/>
+            <Rectangle Canvas.Left="465" Canvas.Top="0" Width="70" Height="1000" Fill="#3C3C3C" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            <Rectangle Canvas.Left="465" Canvas.Top="275" Width="70" Height="70" Fill="#555555"/>
+            <Rectangle Canvas.Left="460" Canvas.Top="270" Width="80" Height="5" Fill="White"/>
+            <Rectangle Canvas.Left="460" Canvas.Top="345" Width="80" Height="5" Fill="White"/>
+            <Rectangle Canvas.Left="460" Canvas.Top="275" Width="5" Height="70" Fill="White"/>
+            <Rectangle Canvas.Left="535" Canvas.Top="270" Width="5" Height="80" Fill="White"/>
+
+            <!-- Semáforo NORTE -->
+            <StackPanel Canvas.Left="491" Canvas.Top="234" Orientation="Vertical" RenderTransformOrigin="0.5,0.5">
+                <StackPanel.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="89.434"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </StackPanel.RenderTransform>
+                <Ellipse x:Name="elipseNorte_Rojo" Fill="Red" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseNorte_Amarillo" Fill="Orange" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseNorte_Verde" Fill="Green" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+            </StackPanel>
+
+            <!-- Semáforo SUR -->
+            <StackPanel Canvas.Left="492" Canvas.Top="336" Orientation="Vertical" RenderTransformOrigin="0.5,0.5">
+                <StackPanel.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="90.042"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </StackPanel.RenderTransform>
+                <Ellipse x:Name="elipseSur_Rojo" Fill="Red" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseSur_Amarillo" Fill="Orange" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseSur_Verde" Fill="Green" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+            </StackPanel>
+
+            <!-- Semáforo ESTE -->
+            <StackPanel Canvas.Left="545" Canvas.Top="284" Orientation="Vertical">
+                <Ellipse x:Name="elipseEste_Rojo" Fill="Red" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseEste_Amarillo" Fill="Orange" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseEste_Verde" Fill="Green" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+            </StackPanel>
+
+            <!-- Semáforo OESTE -->
+            <StackPanel Canvas.Left="440" Canvas.Top="284" Orientation="Vertical">
+                <Ellipse x:Name="elipseOeste_Rojo" Fill="Red" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseOeste_Amarillo" Fill="Orange" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+                <Ellipse x:Name="elipseOeste_Verde" Fill="Green" Style="{StaticResource EstiloSemaforo}">
+                    <Ellipse.Effect>
+                        <DropShadowEffect ShadowDepth="0" BlurRadius="5" Opacity="0" Color="White"/>
+                    </Ellipse.Effect>
+                </Ellipse>
+            </StackPanel>
+        </Canvas>
+
+        <!-- Panel lateral derecho -->
+        <StackPanel Orientation="Vertical" Margin="0,10,0,50"
+                    HorizontalAlignment="Right" Width="290"  Background="#3C3C3C">
+            <TextBlock Text="Controles" FontSize="24" Foreground="White" Margin="0 0 0 10"/>
+            <Button Content="Iniciar Simulación" Margin="0 5" Height="34" Click="BtnIniciar_Click"/>
+            <Button Content="Pausar" Margin="0 5" Height="34" Click="BtnPausar_Click"/>
+            <Button Content="Reiniciar" Margin="0 5" Height="34" Click="BtnReiniciar_Click"/>
+            <Button Content="Generar Tráfico" Margin="0 5" Height="34" Click="BtnGenerarTráfico_Click"/>
+            <TextBlock Text="Semáforos manual" Foreground="White" Width="284"/>
+            <TextBlock Text="Control individual por dirección:" Foreground="White" Width="276"/>
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal" Margin="0,2">
+                    <TextBlock Text="Norte:" Width="60" Foreground="White"/>
+                    <Button Content="R" Width="30" Click="BtnNorte_R_Click"/>
+                    <Button Content="A" Width="30" Click="BtnNorte_A_Click"/>
+                    <Button Content="V" Width="30" Click="BtnNorte_V_Click"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,2">
+                    <TextBlock Text="Sur:" Width="60" Foreground="White"/>
+                    <Button Content="R" Width="30" Click="BtnSur_R_Click"/>
+                    <Button Content="A" Width="30" Click="BtnSur_A_Click"/>
+                    <Button Content="V" Width="30" Click="BtnSur_V_Click"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,2">
+                    <TextBlock Text="Este:" Width="60" Foreground="White"/>
+                    <Button Content="R" Width="30" Click="BtnEste_R_Click"/>
+                    <Button Content="A" Width="30" Click="BtnEste_A_Click"/>
+                    <Button Content="V" Width="30" Click="BtnEste_V_Click"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,2">
+                    <TextBlock Text="Oeste:" Width="60" Foreground="White"/>
+                    <Button Content="R" Width="30" Click="BtnOeste_R_Click"/>
+                    <Button Content="A" Width="30" Click="BtnOeste_A_Click"/>
+                    <Button Content="V" Width="30" Click="BtnOeste_V_Click"/>
+                </StackPanel>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Activar modo manual" Margin="0 5" Height="34" Width="140" Click="BtnActivarManual_Click"/>
+                <Button Content="Activar modo automático" Margin="0 5" Height="34" Width="140" Click="BtnActivarAuto_Click"/>
+            </StackPanel>
+            <TextBlock Text="Velocidad" Foreground="White" Margin="10 10 0 0"/>
+            <Slider Minimum="1" Maximum="5" Value="3" Margin="0 0 0 10"/>
+            <TextBlock Text="Bitácora de eventos" Foreground="White"/>
+            <ScrollViewer Height="160">
+                <ListBox x:Name="BitacoraEventos" Background="Black" Foreground="White" Height="170"/>
+            </ScrollViewer>
+        </StackPanel>
+
+        <DockPanel Background="#333333" Height="50" VerticalAlignment="Bottom">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="10">
+                <TextBlock x:Name="txtContadores" Text="Norte: 0 | Sur: 0 | Este: 0 | Oeste: 0" Foreground="White" Margin="20,0"/>
+                <TextBlock x:Name="txtAmbulancias" Text="| Ambulancias: 0" Foreground="LightBlue" Margin="20,0"/>
+                <TextBlock x:Name="txtEstado" Text="| Estado: En espera" Foreground="LightGreen" Margin="20,0"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>

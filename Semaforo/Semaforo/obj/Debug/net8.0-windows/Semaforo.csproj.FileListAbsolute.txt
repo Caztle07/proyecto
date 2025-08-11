@@ -1,0 +1,107 @@
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_MarkupCompile.cache
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.g.resources
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfoInputs.cache
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfo.cs
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.csproj.CoreCompileInputs.cache
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.exe
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.deps.json
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.runtimeconfig.json
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\refint\Semaforo.dll
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.genruntimeconfig.cache
+C:\Users\Anthony\source\repos\Semaforo\Semaforo\obj\Debug\net8.0-windows\ref\Semaforo.dll
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.exe
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.deps.json
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.runtimeconfig.json
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_MarkupCompile.cache
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.g.resources
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfoInputs.cache
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfo.cs
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.csproj.CoreCompileInputs.cache
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\refint\Semaforo.dll
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.genruntimeconfig.cache
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\ref\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_emergencia.png
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_normal.png
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.exe
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.deps.json
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.runtimeconfig.json
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_Content.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_MarkupCompile.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.g.resources
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfoInputs.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfo.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.csproj.CoreCompileInputs.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\refint\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.genruntimeconfig.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\AA\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\ref\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_emergencia.png
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_normal.png
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.exe
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.deps.json
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.runtimeconfig.json
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_Content.g.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_MarkupCompile.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.g.resources
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfoInputs.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfo.cs
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.csproj.CoreCompileInputs.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\refint\Semaforo.dll
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.genruntimeconfig.cache
+C:\Users\Michelle Elizondo\OneDrive - Universidad Latina\Documentos\Documentos de la U\Octavo Cuatri 2025\Sistemas Operativos\Proyecto\Contiene más botones\Semaforo\Semaforo\Semaforo\obj\Debug\net8.0-windows\ref\Semaforo.dll
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_emergencia.png
+C:\Users\Justin\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_normal.png
+C:\Users\Justin\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_Content.g.cs
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_emergencia.png
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Imagenes\carro_normal.png
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.exe
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.deps.json
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.runtimeconfig.json
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\bin\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_Content.g.cs
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo_MarkupCompile.cache
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.g.resources
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfoInputs.cache
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.AssemblyInfo.cs
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.csproj.CoreCompileInputs.cache
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.dll
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\refint\Semaforo.dll
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.pdb
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\Semaforo.genruntimeconfig.cache
+C:\Users\Anthony\Desktop\Semaforo\Semaforo\obj\Debug\net8.0-windows\ref\Semaforo.dll
